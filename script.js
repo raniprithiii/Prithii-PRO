@@ -22,5 +22,5 @@ setInterval(createHeart, 700);
 
 // Welcome animation
 window.addEventListener("load", () => {
-    console.log("Welcome to Prithii's Creative Portfolio 💚");
+    console.log("Welcome to PRITHIKA's Creative Portfolio 💚");
 });

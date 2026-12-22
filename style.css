@@ -11,7 +11,7 @@
 
 body {
     background: #f3fff0;
-    color: #315c42;
+    color: #87CEEB;
     overflow-x: hidden;
 }
 
@@ -31,7 +31,7 @@ header {
 .logo {
     font-size: 28px;
     font-weight: 800;
-    color: #377b50;
+    color: #87CEEB;;
     text-decoration: none;
 }
 
@@ -41,7 +41,7 @@ header {
 
 nav a {
     text-decoration: none;
-    color: #315c42;
+    color:#87CEEB; ;
     margin-left: 23px;
     font-size: 14px;
     font-weight: 500;
@@ -68,7 +68,7 @@ nav a:hover {
 }
 
 .welcome, .tag {
-    color: #77a95c;
+    color: #87CEEB;;
     letter-spacing: 3px;
     font-size: 12px;
     font-weight: 700;
@@ -81,7 +81,7 @@ nav a:hover {
 }
 
 .home h1 span, .heading span {
-    color: #7cbd74;
+    color: #87CEEB;
 }
 
 .home h2 {
@@ -92,7 +92,7 @@ nav a:hover {
 
 .home-content > p:not(.welcome) {
     line-height: 1.9;
-    color: #64806c;
+    color: #87CEEB;
 }
 
 .buttons {
@@ -120,8 +120,8 @@ nav a:hover {
 
 .btn-outline {
     background: transparent;
-    border: 2px solid #80c879;
-    color: #438b55;
+    border: 2px so;
+    color: #87CEEB;
 }
 
 .profile-card {
@@ -177,7 +177,7 @@ section:not(.home) {
 .heading {
     font-size: 38px;
     margin: 15px 0 40px;
-    color: #315c42;
+    color: #87CEEB;
 }
 
 .about-box {
@@ -199,7 +199,7 @@ section:not(.home) {
 
 .about-box h3 {
     margin-bottom: 15px;
-    color: #5b9b62;
+    color: #87CEEB;
 }
 
 .about-box p {
